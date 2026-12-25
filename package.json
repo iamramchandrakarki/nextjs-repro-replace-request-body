@@ -1,0 +1,17 @@
+{
+  "name": "nextjs-repro-replace-request-body",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "repro": "node reproduce.mjs"
+  },
+  "dependencies": {
+    "next": "16.6.0-canary.35",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
